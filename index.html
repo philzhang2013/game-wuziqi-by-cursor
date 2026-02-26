@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>五子棋小游戏</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>五子棋</h1>
+      <p class="subtitle">玩家执黑 · 电脑执白 · 15×15 棋盘</p>
+    </header>
+
+    <main class="app-main">
+      <section class="side-panel">
+        <div class="status-card">
+          <div id="game-status" class="status-text">当前轮到：黑子</div>
+          <div class="status-sub" id="game-hint">点击棋盘交叉点落子</div>
+        </div>
+        <div class="control-card">
+          <button id="restart-btn" class="btn primary">重新开始</button>
+          <button id="undo-btn" class="btn secondary">悔棋</button>
+        </div>
+        <div class="info-card">
+          <h2>规则说明</h2>
+          <ul>
+            <li>你扮演黑子先手，电脑扮演白子。</li>
+            <li>任意方向（横、竖、斜）先连成 5 子者获胜。</li>
+            <li>点击“悔棋”撤销上一手；“重新开始”重置棋局。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="board-wrapper">
+        <div id="board" class="board" aria-label="五子棋棋盘"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>Made with HTML · CSS · JavaScript</span>
+    </footer>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
+
